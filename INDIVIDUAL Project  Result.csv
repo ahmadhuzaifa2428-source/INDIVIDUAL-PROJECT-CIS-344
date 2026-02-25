@@ -1,0 +1,25 @@
+"Recipe Name",Author,Ingredient,Tag,"User Comment",Rating
+"Chicken Alfredo",mike1,"2 chicken breasts",Dinner,"This was really good!",5
+"Chicken Alfredo",mike1,"2 chicken breasts",Italian,"This was really good!",5
+"Chicken Alfredo",mike1,"250g pasta",Dinner,"This was really good!",5
+"Chicken Alfredo",mike1,"250g pasta",Italian,"This was really good!",5
+"Chicken Alfredo",mike1,"1 cup alfredo sauce",Dinner,"This was really good!",5
+"Chicken Alfredo",mike1,"1 cup alfredo sauce",Italian,"This was really good!",5
+Pancakes,sara2,"2 cups flour",Breakfast,"Easy and quick recipe.",4
+Pancakes,sara2,"1 cup milk",Breakfast,"Easy and quick recipe.",4
+Pancakes,sara2,"2 eggs",Breakfast,"Easy and quick recipe.",4
+"Spaghetti Bolognese",alex3,"200g ground beef",Dinner,"Loved the flavor!",5
+"Spaghetti Bolognese",alex3,"200g ground beef",Italian,"Loved the flavor!",5
+"Spaghetti Bolognese",alex3,"1 cup tomato sauce",Dinner,"Loved the flavor!",5
+"Spaghetti Bolognese",alex3,"1 cup tomato sauce",Italian,"Loved the flavor!",5
+"Spaghetti Bolognese",alex3,Spaghetti,Dinner,"Loved the flavor!",5
+"Spaghetti Bolognese",alex3,Spaghetti,Italian,"Loved the flavor!",5
+"Caesar Salad",emma4,"Romaine lettuce",Healthy,"Very fresh and light.",4
+"Caesar Salad",emma4,"Romaine lettuce",Lunch,"Very fresh and light.",4
+"Caesar Salad",emma4,"Caesar dressing",Healthy,"Very fresh and light.",4
+"Caesar Salad",emma4,"Caesar dressing",Lunch,"Very fresh and light.",4
+"Caesar Salad",emma4,Croutons,Healthy,"Very fresh and light.",4
+"Caesar Salad",emma4,Croutons,Lunch,"Very fresh and light.",4
+"Grilled Cheese",noah5,"2 slices bread",Snack,"Simple but delicious.",5
+"Grilled Cheese",noah5,"2 slices cheese",Snack,"Simple but delicious.",5
+"Grilled Cheese",noah5,Butter,Snack,"Simple but delicious.",5
